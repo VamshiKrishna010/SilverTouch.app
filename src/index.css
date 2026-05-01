@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #1a1a1a;
+  background: #e7e9ec;
+  font-family: Inter, "Atkinson Hyperlegible", system-ui, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#root {
+  box-sizing: border-box;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.senior-app {
+  --app-bg: #fafaf7;
+  --app-surface: #ffffff;
+  --app-surface-strong: #fff8e7;
+  --app-text: #1a1a1a;
+  --app-muted: #3d3d3d;
+  --app-border: #c7c3b5;
+  --app-primary: #1e5ba8;
+  --app-danger: #d32f2f;
+  --app-success: #2e7d32;
+  --app-purple: #5b3aa4;
+  --app-amber: #9a5b00;
+  font-size: calc(20px * var(--app-font-scale, 1));
+  line-height: 1.6;
+  color: var(--app-text);
+  background: var(--app-bg);
+  overflow-x: hidden;
+}
+
+.senior-app.high-contrast {
+  --app-bg: #ffffff;
+  --app-surface: #ffffff;
+  --app-surface-strong: #f3f3f3;
+  --app-text: #000000;
+  --app-muted: #111111;
+  --app-border: #000000;
+  --app-primary: #004aad;
+  --app-danger: #b00020;
+  --app-success: #006b1f;
+  --app-purple: #3b197d;
+  --app-amber: #7a4300;
+}
+
+.screen-panel {
+  animation: screen-in 180ms ease-out;
+}
+
+@keyframes screen-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.press-feedback {
+  transition:
+    transform 120ms ease,
+    filter 120ms ease,
+    background-color 120ms ease,
+    border-color 120ms ease;
+}
+
+.press-feedback:active {
+  transform: scale(0.97);
+  filter: brightness(0.95);
+}
+
+.focus-ring:focus-visible {
+  outline: 4px solid #f6c343;
+  outline-offset: 3px;
+}
